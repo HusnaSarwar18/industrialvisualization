@@ -1,0 +1,7 @@
+{
+  "name": "Punjab Industrial Intelligence Platform",
+  "description": "A premium consulting capability demo for mapping manufacturing industries in Punjab, featuring census execution workflows, GIS intelligence, and policy dashboards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
